@@ -80,7 +80,7 @@ BSS.books.mid={title:'Mid game in depth',view:'mid',icon:'Supreme Star Amulet',s
  {n:'The auto-jelly tool in Natro and Revolution rolls while you sleep. Set it to stop at Mythic.'}]},
 {t:'Levels against slots against gifting',s:'Where the next trillion goes',i:'Hive Bee',b:[
  {t:[['At this point','Better','Not yet'],[['Placeholder bees left','Mythics','Levels'],['48 slots, level 15','Slots 49 and 50','Level 16'],['50 slots, level 15','4/5 star, then level 16','Level 17'],['Level 16','Six gifted Tadpoles','Mutations'],['Level 17','The rest gifted, and a second star passive','Tide Popper']]]},
- {l:['**Gifting order:** one Buoyant, one Tadpole, five more Tadpoles, then one or two Buoyants for each Tadpole, and the other Buoyants last.','**Levelling order:** Diamonds first once you run several, then Tadpoles if you underfill or Buoyants if you don\'t, then Music Bees.']},
+ {l:['**Gifting order:** one Buoyant, one Tadpole, five more Tadpoles, then one or two Buoyants for each Tadpole, and the other Buoyants last.','**Levelling order:** Diamonds first once you run several, then Tadpoles if you underfill or Buoyants if you don\'t, then Music Bees.','**Before the big levels:** get a gifted Puppy Bee (20% more bond from treats) and Bond From Treats on your Moon Amulet (up to 10%). From level 16 to 20 the two save nearly 300 trillion honey.']},
  'The guides agree on the reason. A level raises every bee a little, while a gifted Tadpole frees a Baby slot and a gifted Buoyant gives the whole hive 1.2x capacity.',
  'What each level costs is on the [Levelling page](#levels).']},
 {t:'Star Amulet steps',s:'2/5, 4/5, two passives',i:'Diamond Star Amulet',b:[
