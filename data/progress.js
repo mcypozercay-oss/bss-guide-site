@@ -19,12 +19,12 @@ BSS.skp=[
 ['Clippers','Basic Eggs are the better use of that honey. Buy them only if you want to cut the vines and catch Commando Chick.','The Complete guide and Decco BSS'],
 ['Elite Barrel','650,000 honey for a bag the Port-O-Hive soon replaces.','Decco BSS says to skip it'],
 ['Scissors','Slow for their price. The next tool worth having is the Bubble Wand.','The Complete guide leaves them out, and an older wiki guide says no'],
-['Golden Rake','20 million honey for a tool the Dipper replaces at 33 bees. Some older player lists still buy it.','The Complete guide and BSGH leave it out'],
+['Golden Rake','20 million honey for a tool the Dipper replaces at 33 bees. Yarikz and some older player lists still buy it.','The Complete guide and BSGH leave it out'],
 ['Spark Staff','60 million honey, and the Dipper is close by.','Every order we read skips it'],
 ['Bucko Guard and Riley Guard','30 million each. Handy if you have spare honey, but the Cobalt and Crimson Guards do the same job better.','Neither main guide lists them. Meta Bee buys them on alts'],
 ['Honeycomb Belt','Takes 50 Glue and 50 Enzymes. The Petal Belt needs 100 Glue and replaces it.','Neither main guide lists it'],
 ['Fire Mask','Its passive is weak, and most players go Blue.','BSGH says so directly'],
-['Honey Mask','Fine if you play by hand. Its passive does almost nothing while you macro.','BSGH calls it optional'],
+['Honey Mask','Fine if you play by hand, and Yarikz likes it on a mixed hive. Its passive does almost nothing while you macro.','BSGH calls it optional'],
 ['Demon Mask and Gummy Mask','The Diamond Mask has far more capacity. Get these later, if you change colour.','BSGH and the Complete guide'],
 ['Petal Wand','Bees collect far more than tools do by now. The Spirit Petal is better spent on the belt.','Most guides. BSGH allows it for the second petal']];
 BSS.prog=[
