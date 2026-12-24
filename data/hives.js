@@ -41,8 +41,8 @@ const CE='Complete Earlygame Guide, March 2026';
 G.Blue.hives.unshift(
 ['mix25','Mixed, 25 bees',CE,'For 25 to 35 bees. All quests go at the same speed, and it needs no macro.',['Five Shy make Red Boost and five Frosty make Blue Boost, so both pollen colours grow.','No Legendaries yet? Rad and Riley stand in for Shy, and more Shocked Bees for Music.'],'Early game'],
 ['mix25b','Mixed, 25 bees, BSGH','BSGH Early-game Guide 101','BSGH\'s example for the same stage, with a few more kinds of bee.',['BSGH says not to copy it one to one. What counts is having each token: both boosts, Focus, Haste, Token Link and Baby Love.','Tabby comes before Festive in this guide.'],'Early game'],
-['mix35','Mixed, 35 bees',CE,'For 35 to 45 bees, if you do a lot of quests by hand.',['Looker, Rad, Hasty, Bumble, Cool and Stubborn are the gifted ones here.','Any gifted bee you roll is worth a slot, except Rascal and Bomber.'],'Mid game'],
-['mix45','Mixed, 45 bees',CE,'The last mixed hive before you collect one gifted bee of every kind.',['Every single bee in it, from Basic up to Commander, is there for its gifted hive bonus.','The next step is the hive for Star Eggs.'],'Mid game']);
+['mix35','Mixed, 35 bees',CE,'For 35 to 45 bees, if you do a lot of quests by hand.',['Looker, Rad, Hasty, Bumble, Cool and Stubborn are the gifted ones here.','Any gifted bee you roll is worth a slot, except Rascal and Bomber.'],'Early game'],
+['mix45','Mixed, 45 bees',CE,'The last mixed hive before you collect one gifted bee of every kind.',['Every single bee in it, from Basic up to Commander, is there for its gifted hive bonus.','The next step is the hive for Star Eggs.'],'Early game']);
 move('Blue','blue-bsgh-extend',EV);move('Red','red-bsgh-vector',RO);move('Red','red-mb-rbc',RO);move('White','white-mb-rbc',RO);
 
 after('Blue','b45',['blue-bsgh-45','45 bees, BSGH','BSGH Early-game Guide 101','BSGH\'s own Early Blue, with a few Mythics already in.',['Frosty and Bubble stand in for Mythics. 19 slots are shown as 10 Bubble and 9 Frosty, but the guide lets you mix 18 of them any way you like.','A Mythic you roll early goes in right away and replaces one of them.','BSGH goes Blue at about 45 bees, later than the Complete Earlygame guide.'],'Early game']);
@@ -91,8 +91,8 @@ nfast:[['Example','Nectar growth','A 2 hour planter gives'],[['Hydroponic in Pin
 nmat:[['Planter','Go back and forth between','What you\'re after'],[['Pesticide','Spider and Pepper','Bitterberries, and Motivating to condense'],['Tacky','Dandelion and Sunflower','Field Dice, and Glitter for the Petal Planter'],['Blue Clay','Bamboo and Pine Tree','Blue Extract for the Hydroponic Planter'],['Red Clay','Mushroom and Rose','Used between Stinger chains'],['Hydroponic','Blue Flower and Bamboo','Loaded Dice, and two nectars to condense'],['Heat-Treated','Mushroom and Pepper','Loaded Dice, and two nectars to condense'],['Petal','Dandelion and Sunflower','Field Dice, Glitter and two nectars'],['The Planter Of Plenty','Mountain Top and any other field','A chance at Turpentine']]],
 nfdrop:[['Field','Extra things its planters drop'],[['Sunflower','Sunflower Seeds, Oil'],['Pineapple','Pineapples, Moon Charms'],['Red fields','Strawberries'],['Blue fields','Blueberries'],['Pepper and Spider','Bitterberries'],['Stump','Gumdrops'],['Pine Tree','Whirligigs'],['Cactus and Rose','Stingers'],['Mushroom','Soft Wax'],['Coconut','Tropical Drinks'],['35 Bee Zone','Coconuts']]]
 });
-/* stages follow bee count: 35 bees is mid game, level 20 fully gifted is endgame */
-for(const k of['b35','b45','blue-bsgh-45','bpre'])move('Blue',k,'Mid game');for(const k of['r35','r45'])move('Red',k,'Mid game');
+/* stages follow bee count: the Supreme Star starts mid game, level 20 fully gifted is endgame */
+for(const k of['b35','b45','blue-bsgh-45','bpre'])move('Blue',k,'Early game');for(const k of['r35','r45'])move('Red',k,'Early game');
 for(const h of['b47','b15','b16','b17','bsemi','bfull','blue-bsgh-prerbc','blue-bsgh-semi'])if(G.Blue.hives.some(x=>x[0]===h))move('Blue',h,'Mid game');
 for(const[h,n]of[['b25','Blue, 25 bees'],['b35','Blue, 35 bees'],['b45','Blue, 45 bees'],['blue-bsgh-45','Blue, 45 bees, BSGH']])G.Blue.hives.find(x=>x[0]===h)[1]=n;
 /* the level printed on the bees in each guide picture */
