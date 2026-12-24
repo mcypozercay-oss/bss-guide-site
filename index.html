@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bee Swarm guide</title>
+<meta name="description" content="Unofficial Bee Swarm Simulator guide: hive builds, combos, quests, beequip prices, trading values, stage guides and 631 full articles.">
+<meta property="og:title" content="Bee Swarm guide">
+<meta property="og:description" content="Unofficial Bee Swarm Simulator guide: hive builds, combos, quests, beequip prices, trading values, stage guides and 631 full articles.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#3d2612">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<nav id="nav" aria-label="Categories">
+  <div id="menu"></div>
+</nav>
+<nav id="dock" aria-label="Stages"></nav>
+<header id="top">
+  <a class="brand sm" href="#home" aria-label="Bee Swarm guide, home"><span id="logo2"></span><span>Bee Swarm guide<small>Unofficial, made by fans</small><small class="by1">by MenoxBTW</small></span></a>
+  <nav id="tabs" aria-label="Pages"></nav>
+  <div class="find"><label class="vh" for="find">Search everything</label><input id="find" type="search" placeholder="Search" autocomplete="off"><div id="hits" hidden></div></div>
+</header>
+<main>
+<nav id="crumbs" aria-label="Breadcrumbs"></nav>
+<nav class="sub scroll" id="sub" aria-label="Reference lists" hidden></nav>
+
+<section data-view="home">
+  <div class="sky band"><div class="pick3">
+    <h1>Bee Swarm Simulator guide</h1><p class="lede">Under 35 bees is early game. From 35 bees to hive level 20 is mid game. Level 20 with every bee gifted is endgame.</p>
+    <div class="stages" id="stagecards"></div>
+    <p class="pgcta"><a class="btn" href="#progress">What should I buy next, and what level should my bees be?</a></p>
+  </div></div>
+  <div class="band honey lineband"><h2>Questlines</h2><div class="lgrid" id="l-lines"></div><p class="more"><a class="btn" href="#quests">All 25 questlines</a></p></div>
+  <div class="band shelfband"><h2>The big guides</h2><p class="lede" id="bk-line"></p><div class="books" id="l-books"></div></div>
+  <div class="band grass"><h2>All-rounder pages</h2><p class="lede">These help at every stage.</p><div class="tiles" id="allround"></div></div>
+  <div class="band"><h2>More guides</h2><div class="tiles" id="l-guides"></div></div>
+  <div class="band honey"><h2>What's new, as of 24 December 2026</h2>
+    <div class="two">
+      <div><h3>In the live game</h3>
+        <ul class="plain"><li><b>21 November:</b> type exact amounts in the Treat Shop, Royal Jelly Shop, Blender and Wind Shrine. Auto-jelly can stop at a bee type.</li>
+        <li><b>8 June:</b> Beesmas 2025 ended. Blooms and Bloom Shakers stayed.</li>
+        <li><b>16 January:</b> Mark Duration bonuses now work on Precise Marks, and gifted Carpenter's tool bonus became x1.25.</li></ul>
+        <p><a href="#updates">Full update log</a></p></div>
+      <div><h3>In the test realm, coming next</h3>
+        <ul class="plain"><li><b>Beesmas 2026 is aimed at 25 December.</b> Onett confirmed the target on Discord. More anomalies are planned mid-event.</li>
+        <li><b>Hive Combos:</b> 204 bonuses for bees in the right shape. <a href="#combos">Browse them all</a></li>
+        <li><b>Anomalies:</b> field minigames in Bamboo, Sunflower and Rose, now also started with Rune Shards.</li>
+        <li><b>Slot Swapper:</b> swaps two bees and keeps level, mutation and beequip.</li>
+        <li><b>Smaller changes:</b> feed Bitterberries until a mutation lands, no 1 million cap on auto-jelly, a x5 field boost through one combo, cheaper ticket Stingers with Gifted Vicious Bee.</li></ul></div>
+    </div>
+    <p>The <a href="#beesmas">Beesmas page</a> covers what to have ready and what each machine gives. Test realm numbers have changed in almost every patch, most recently on 22 December. No new zones, backpacks or bees have been announced.</p>
+  </div>
+  <div class="band"><h2>Videos and guides</h2>
+    <div class="two"><div><h3>Watch</h3><p id="vl-line"></p><div class="chips" id="l-videos"></div></div><div><h3>Read</h3><div id="l-reads"></div></div></div>
+    <p class="muted">The advice on this site comes from written guides. Videos can't be played from here, so they're sorted by title, channel and chapter list.</p></div>
+</section>
+
+<section data-view="quests" hidden>
+  <div class="band honey"><h1>Questlines</h1><p class="lede">Every questline outside Beesmas, each in its own section. What each quest asks for, what it pays and where to find it.</p></div>
+  <div id="qh-list"></div>
+  <div class="band"><h2>How this was checked</h2><div class="two"><ul class="plain"><li>Names, requirements and rewards come from the Bee Swarm Simulator Wiki, saved on 24 December 2026, unless a quest says otherwise.</li><li>The wiki keeps most quests twice: on the quest giver's page and on its Quests page. We compared the two copies. Where they differ, the quest shows both.</li></ul><ul class="plain"><li>Each section lists its own sources, with the date its wiki page was last edited and the videos that cover it.</li><li>Videos were matched by title and description. We did not watch them.</li><li>Beesmas quests are left out: Bee Bear, Bubble Bee Man, ornaments and Beesmas machines.</li></ul></div><p>Which ones to do first: <a href="#quest-guide">Quest guide</a>.</p></div>
+</section>
+
+<section data-view="line" hidden>
+  <div class="band honey"><h1 id="ln-h"></h1><p class="lede" id="ln-p"></p></div>
+  <div class="qbook" id="ln-body"></div>
+</section>
+
+<section data-view="hives" hidden>
+  <div class="band honey"><h1 id="hv-h"></h1><p class="lede" id="hv-line"></p><div class="chips pick" data-pick role="group" aria-label="Your hive colour"></div></div>
+  <div class="steps-nav" data-secs></div>
+  <div class="band" data-n="Builds"><div class="buildnav" id="f-build"></div>
+    <div class="build"><div><div class="hivebox"><div class="cellwrap" id="hv-comb"></div></div><p class="muted" id="hv-n"></p></div><div id="hv-text"></div></div></div>
+  <div class="book" data-book="hive" data-n="Full guide"></div>
+  <a class="band planlink" href="#planner"><span class="slot" id="pl-ic"></span><span><b>Hive planner</b>Lay out your own 50 slots and see which Hive Combos they form.</span></a>
+  <div class="band grass" data-n="Videos"><h2>Hive videos</h2><div class="vids" data-vid="hives"></div></div>
+</section>
+
+<section data-view="boosting" hidden>
+  <div class="band honey"><h1 id="bo-h"></h1><p class="lede" id="bo-line"></p><div class="chips pick" data-pick role="group" aria-label="Your hive colour"></div></div>
+  <div id="bo-list"></div>
+  <div class="book" data-book="boost"></div>
+  <div class="band grass"><h2>Everything that boosts a field</h2><table class="stack" data-t="stack"></table></div>
+  <div class="band"><h2>Consumables</h2><p>Using a second one only resets its timer. Take Super Smoothie first and bring the cheap ones back when it ends.</p><table class="stack" data-t="pots"></table></div>
+  <div class="band"><h2>Buffs to have up first</h2><table class="stack" data-t="buffs"></table></div>
+  <div class="band grass"><h2>Boosting videos</h2><div class="vids" data-vid="boosting"></div></div>
+</section>
+
+<section data-view="robo-bear" hidden>
+  <div class="band honey"><h1>Robo Bear Challenge</h1><p class="lede">Decide what the run is for before you start: drives, round 25, or a Balloon Blessing.</p></div>
+  <div class="book" data-book="rbc"></div>
+  <div class="band grass"><h2>Every upgrade and what it does</h2><details><summary>Open the full table</summary><table class="stack" id="t-robo"></table></details></div>
+  <div class="band"><h2>Robo Bear hives</h2><p>Six hives built for the challenge are on the Hives page: <a href="#hives" data-build="blue-rbc-un">Blue, just Blue bees</a>, <a href="#hives" data-build="blue-rbc-semi">Blue with attackers</a>, <a href="#hives" data-build="blue-rbc-inv">Blue, fully built for it</a>, <a href="#hives" data-build="red-bsgh-vector">Red with extra Vectors</a>, <a href="#hives" data-build="red-mb-rbc">a cheaper Red one</a> and <a href="#hives" data-build="white-mb-rbc">White</a>.</p></div>
+  <div class="band grass" data-vt="Robo Bear"></div>
+</section>
+
+<section data-view="combos" hidden>
+  <div class="band honey"><h1>204 Hive Combos</h1><p class="lede">Test realm only, as of 22 December 2026. Put the listed bees in the exact shape and the bonus stays on until one moves.</p><div class="chips pick" data-pick role="group" aria-label="Your hive colour"></div></div>
+  <div class="steps-nav" data-secs></div>
+  <div class="band" data-n="What can I form?"><h2>What can your hive form?</h2><p>Pick the bees you have, or load a hive. The list below shows every combo those bees complete.</p>
+    <div class="chips" id="cf-load"></div><div class="facesel" id="cf-bees"></div><p class="count" id="cf-n" aria-live="polite"></p><div class="minis" id="cf-out"></div>
+    <p><a class="btn" href="#planner">Lay them out in the Hive planner</a></p></div>
+  <div class="band" data-n="Best picks"><h2 id="co-h"></h2><p>Opinions from Banana and catSam on the test version. We found no measured honey numbers for any of them yet.</p><div class="cards" id="l-picks"></div>
+    <h3 style="margin-top:28px">Any hive, or an alt</h3><div class="cards" id="l-any"></div></div>
+  <div class="book" data-book="combos" data-n="Full guide"></div>
+  <div class="band grass" data-n="Start here"><h2>Which combos to form first</h2><p>Work down to your stage. Form the cheap ones once each for the reward, then keep only what fits your hive.</p><table class="stack" data-t="cstart"></table><ol class="steps" style="margin-top:20px"><li>Write down the bees your hive needs anyway.</li><li>Pick combos made from those bees first.</li><li>Add one extra bee only if the bonus beats a Diamond, Precise or Vector in that slot.</li><li>Move bees with Slot Swappers, so levels and mutations stay.</li><li>Run an hour before and after, and compare.</li></ol></div>
+  <div class="band" data-n="All 204"><h2>All combos</h2><div class="tools"><input id="q-combos" type="search" placeholder="Bee, bonus or reward" aria-label="Filter combos"><div class="chips" id="f-ctype"></div><label class="switch"><input type="checkbox" id="easy"> Only ones with no gifted bees or mutation</label></div>
+    <p id="n-combos" class="count" aria-live="polite"></p><div class="combos" id="l-combos"></div></div>
+  <div class="band grass" data-n="Videos"><h2>Combo videos</h2><div class="vids" data-vid="combos"></div></div>
+</section>
+
+<section data-view="beequips" hidden>
+  <div class="band honey"><h1 id="bq-h"></h1><p class="lede">What to look for, who wears it, and which ones matter most. HB means hive bonus.</p><div class="chips pick" data-pick role="group" aria-label="Your hive colour"></div></div>
+  <div class="band"><table class="stack" id="t-bq"></table><p id="bq-avoid"></p></div>
+  <div class="band grass"><h2>How waxing works</h2><div class="two"><div><table class="stack" data-t="wax"></table></div><ul class="plain"><li>A beequip has five wax slots, and a miss still uses one.</li><li>Every wax point upgrades one stat, picked at random from that beequip's own list. Some stats are far likelier than others.</li><li>Some upgrades only come from Caustic points, and those are often the ones people want.</li><li>Stars are the beequip's potential. Wax never changes them. More stars mean better base stats, bigger upgrades and better odds on the rare ones, but no guarantee.</li><li>The game shows stars rounded, so two beequips with the same stars can still differ.</li><li>Turpentine clears all five slots and brings back the original base stats. It takes 10 Super Smoothies, 10 Caustic Wax, 100 Star Jelly and 1,000 Honeysuckle to make.</li></ul></div></div>
+  <div class="band"><h2>Which waxes, in which order</h2><table class="stack" data-t="waxo"></table><div class="two"><ul class="plain"><li><b>Caustic goes first.</b> Three out of four destroy the beequip, so you don't want other wax on it yet.</li><li><b>Never a second Caustic.</b> Only 1 beequip in 16 survives two.</li><li><b>Hards before Softs.</b> See what lands, then use Softs to finish safely.</li></ul><ul class="plain"><li><b>Swirled comes after points have landed.</b> It rolls the base stats and all earned points again, so it does very little on a fresh beequip. It can also lose a stat you liked.</li><li><b>Early on, keep Caustic and Swirled for planters.</b> Soft Wax is enough for a hive that will change.</li><li><b>Turpentine is for beequips worth more than the Turpentine.</b> Meta Bee says to leave it alone until you own The Planter Of Plenty.</li></ul></div></div>
+  <div class="band honey"><h2>Your odds on each beequip</h2><p>Pick a beequip and its stars to see what wax can hit.</p><div class="wx"><span class="slot" id="wx-pic"></span><div><label for="wx-sel"><b>Beequip</b></label><select id="wx-sel"></select></div><div><label for="wx-pot"><b>Potential</b></label><select id="wx-pot"></select></div></div><table class="stack" id="t-wx"></table><p class="muted">Worked out from the upgrade weights in the wiki's copy of the game data. "Somewhere in 5 Hard" counts the misses. "Caustic that lands" is after it survives the 25% roll, so divide by four for a fresh one. Odds shift a little once a stat reaches its most points.</p></div>
+  <div class="band"><h2>What to do with yours</h2><table class="stack" data-t="waxdo"></table><p>Recipes are on the <a href="#tables">tables page</a>, and the planter spots that give Caustic and Swirled are on the <a href="#planters">Nectar page</a>.</p></div>
+  <div class="band grass"><h2>How much is your beequip worth?</h2><p>Pick your beequip, tap the stats it has, and get one price in Star Signs.</p><p><a class="btn" href="#beequip-prices">Open the price checker</a></p>
+    <div class="two"><ul class="plain"><li><b>The stats set the price.</b> A fully waxed Pink Shades goes from about 4 to over 3,000 depending on what it rolled.</li><li><b>Stars set the unwaxed price</b>, because the buyer pays for the chance to wax it. A 5 star Pink Shades is about 22, a 3 star about 5.</li></ul><ul class="plain"><li><b>Bad wax lowers the value.</b> A Festive Wreath with 8% mark duration is 9 to 10 unwaxed, and 5 to 6 with all five slots used.</li><li><b>One more percent can double the price.</b> Elf Cap goes 6, 22, 52, 120 for 4, 5, 6 and 7% honey at hive.</li></ul></div></div>
+  <div class="band"><h2>Trading beequips safely</h2><div class="two"><ul class="plain"><li>You need 20 bees and three Cadet or Hotshot badges: Playtime Cadet, Ability Cadet and Battle Hotshot.</li><li>Open the item inspector and read the stats, the stars and the wax slots. The name alone tells you nothing.</li><li>Ask which prices the other player is using, and check the date. Prices from before the trading breaks no longer fit.</li></ul><ul class="plain"><li>Everything goes through one trade window. Refuse trust trades, middlemen and "I'll give the rest after".</li><li>Bees and eggs can't be traded, so an offer for one is a scam.</li><li>Trading was switched off from September to December 2025 and again for a few weeks in summer 2026. Anything bought or made from 15 to 31 July 2026 can have trade limits.</li></ul></div></div>
+  <div class="band honey"><h2>Waxing and trading videos</h2><div class="vids" data-vid="beequips"></div><p class="muted">The waxing advice comes from the wiki's Beequip and Waxes pages, <a href="https://meta-bee.com/">Meta Bee's</a> waxing guide and <a href="https://bsstools.org/">bsstools.org</a>. You can check single stats on the <a href="https://bssmvalues.com/wax">BSS Values wax calculator</a>. The videos are listed for watching and were not used as a source.</p></div>
+  <div class="band"><h2>Every beequip</h2><div class="tools"><input id="q-beequips" type="search" placeholder="Name or stat" aria-label="Filter beequips"></div><div class="cards" id="l-beequips"></div></div>
+</section>
+
+<section data-view="amulets" hidden>
+  <div class="band honey"><h1 id="am-h"></h1><p class="lede" id="am-star"></p><div class="chips pick" data-pick role="group" aria-label="Your hive colour"></div></div>
+  <div class="band"><h2>What to chase at each stage</h2><table class="stack" data-t="amst"></table></div>
+  <div class="band grass"><h2>Star Amulets, and what each needs</h2><div class="two"><div><table class="stack" data-t="stars"></table></div><div><p>The count is gifted kinds you have ever discovered, not the ones in your hive now.</p><p>Each roll below the Supreme is replaced soon after, so guides keep that honey. The one exception is a mini Guiding alt, which can stop at a Diamond Star with Guiding Star, about a 1 in 200 roll.</p></div></div></div>
+  <div class="band honey"><h2>Stats to keep</h2><p>Numbers are the best possible roll. An equals sign means the two matter about the same.</p><table class="stack" id="t-am"></table></div>
+  <div class="band grass"><h2>The Supreme Star ladder</h2><div class="two"><div><p>It needs 40 gifted kinds. A roll costs 10 billion honey, or 500 billion for two guaranteed passives.</p><p>A score like 4/5 means four of the five stats are on your colour's list. High numbers beat a full set: the Definitive guide takes a 4/5 with high rolls over a 5/5 with low ones.</p><p>A second passive of Star Shower or Guiding Star gives 1.25x capacity on its own, so don't throw one away for slightly better stats.</p></div><div><table class="stack" data-t="ssa"></table></div></div></div>
+  <div class="band"><h2>Mutations</h2><table class="stack" id="t-mu"></table></div>
+  <div class="band honey"><h2>How many Bitterberries?</h2><div class="two"><div><p>Feed a Neonberry first. It makes the bee radioactive for 11 minutes, and each Bitterberry then has a 1% chance. An Atomic Treat always works.</p><p>Rolls get better up to level 25 and lean low, so level the bee before you spend berries.</p><label for="berries">Bitterberries you have</label><input id="berries" type="number" min="1" max="5000" value="100"></div><div class="bars" id="berryout" aria-live="polite"></div></div></div>
+  <div class="band grass"><h2>Amulet videos</h2><div class="vids" data-vid="amulets"></div></div>
+</section>
+
+<section data-view="planters" hidden>
+  <div class="band grass"><h1>Nectar guide</h1><p class="lede" id="pl-line"></p><div class="chips pick" data-pick role="group" aria-label="Your hive colour"></div></div>
+  <div class="steps-nav" data-secs></div>
+  <div class="band" data-n="How it works"><h2>How nectar works</h2><div class="two"><div><ul class="plain"><li>Nectars are buffs that mostly come from planters. A weak nectar is the most common reason a good hive fills slowly.</li><li>You can have three planters out: one of each type, and one per field.</li><li>Bees sip from planters while you gather there. That gives you nectar and helps the planter grow. Shy Bee sips twice as often.</li><li>Every harvest gives nectar. The items you get depend on how grown it was.</li></ul></div>
+    <div><ul class="plain"><li>A nectar stacks up to 24 hours, and gets stronger as it does.</li><li>It keeps draining while you're offline, unless it's in the Nectar Pot.</li><li>Each harvest slows the next planter in that field by an hour or more, up to 48 hours. That's why every setup moves around.</li><li>From 95% grown, a planter can start smoking and turn into a Puffshroom.</li><li>You can't harvest during a Robo Bear round.</li></ul></div></div></div>
+  <div class="band grass" data-n="Where it grows"><h2>Where each nectar grows</h2><table class="stack" data-t="nfields"></table><p>Every one adds up to x1.05 Honey Per Pollen too, whatever your colour.</p></div>
+  <div class="band" data-n="By colour"><h2>Which ones your colour needs</h2><table class="stack" data-t="nprio"></table></div>
+  <div class="band honey" data-n="Strength"><div class="two"><div><h2>How strong is your nectar?</h2><p>The curve climbs early, so topping up all five beats maxing one. Five nectars at 50 to 70% still beat four at 90%.</p><label for="hours">Hours stacked</label><select id="hours"></select></div><div><table class="stack" id="t-nect"></table></div></div></div>
+  <div class="band" data-n="Setups"><h2>Setups by hours macroed</h2><p>The percentages are the lowest each nectar should fall to. All of these use three planters, collected every 2 hours: Blue Clay, Red Clay, Tacky and Pesticide until you own better ones.</p><table class="stack" data-t="nsetup"></table><p>These are Blue settings. Red puts Invigorating, Refreshing and Satisfying first. White starts with Satisfying, Motivating and Refreshing.</p>
+    <h3 class="sp">With endgame planters</h3><table class="stack" data-t="nend"></table>
+    <h3 class="sp">The same thing by hand</h3><p>A fixed cycle for the all-day setup. Each slot moves one field along every 2 hours.</p><table class="stack" data-t="ncycle"></table></div>
+  <div class="band grass" data-n="First planters"><div class="two"><div><h2>Your first planters</h2><p>This is where the wax for Tacky and Pesticide comes from. Small Puffshrooms at :15 and :45 fill in the Soft Wax and Neonberries.</p><table class="stack" data-t="nfirst"></table></div>
+    <div><h2>How players hold all five</h2><p>Invigorating is the hardest to keep, so it goes first. It gets built to 24 hours, then parked in the Nectar Pot in the 30 bee zone for 5 tickets, any amount.</p><p>With the other four maxed, it comes back out and the all-day setup keeps it going. You have to take a nectar out before you can store another.</p><p>All of this can take more than 48 hours of macroing. With only the cheap planters, nectars still drain slowly.</p></div></div></div>
+  <div class="band" data-n="Build it fast"><h2>Building a nectar fast</h2><div class="two"><div><ul class="plain"><li>Gathering in the planter's own field is the biggest help, because your bees sip it. It costs honey while you do it.</li><li>More Polar Power means more sipping.</li><li>Glitter adds 25% growth. Clouds add 8% each, up to 20%.</li><li>The right field matters: a planter grows up to 50% faster in the fields it likes.</li><li>The guide says to keep your Glitter until after the Petal Belt and Diamond Mask.</li></ul></div><div><table class="stack" data-t="nfast"></table><p class="muted">Two hours of growth, with the planter's own bonus, the field bonus, Glitter and sipping together.</p></div></div></div>
+  <div class="band honey" data-n="Not all day"><h2>If you don't macro all day</h2><div class="two"><div><p>The Offline Voucher is close to a must here. Planters keep growing for up to 24 hours while you're away.</p><ul class="plain"><li>24 hours of Satisfying in the Nectar Pot is the best thing to have ready for a boost.</li><li>Four nectars is realistic. Invigorating isn't worth chasing by hand.</li><li>The Nectar Condenser, in the 35 bee zone, turns 12 hours of a nectar into a 4 hour vial. That's better than letting it drain.</li><li>Planters left in the ground are fine when you log off.</li></ul></div><div><table class="stack" data-t="nman"></table></div></div>
+    <h3 class="sp">Macroing part of the day</h3><p>Same setup without Invigorating. Comforting waits in the pot while you're away, and the planters you leave behind go in the three fields the macro never uses.</p><table class="stack" data-t="nstop"></table></div>
+  <div class="band" data-n="Planters"><h2>Every planter</h2><table class="stack" data-t="planters"></table>
+    <ul class="plain" style="margin-top:18px"><li>Hydroponic replaces Blue Clay, Heat-Treated replaces Red Clay, and Petal replaces Tacky.</li><li>If you gather in Pine Tree and own Hydroponic, Comforting grows better in Bamboo. In Pine Tree your bees sip it too early.</li><li>Mountain Top is slightly better than Cactus for Red Clay: half its flowers are red, against 46.5%. Mondo Chick can kill you there, so it suits players with a Coconut Canister.</li></ul>
+    <h3 class="sp">What they cost</h3><table class="stack" id="t-pcost"></table></div>
+  <div class="band grass" data-n="Materials"><h2>Planters for materials</h2><p>When you don't have a boost coming up, planters do more good as a source of materials. Wax comes first, then Glitter. The Petal Planter, Diamond Mask, Petal Belt and the two guards take 300 between them.</p><table class="stack" data-t="nmat"></table></div>
+  <div class="band" data-n="Wax"><h2>Guaranteed waxes</h2><p>A fully grown planter in that field. Each pair works again after 36 days, except Red Clay in Pine Tree, which is weekly.</p><table class="stack" data-t="waxp"></table></div>
+  <div class="band grass" data-n="Drops"><h2>Drops worth planning for</h2><table class="stack" data-t="seq"></table></div>
+  <div class="band" data-n="Fields and fixes"><div class="two"><div><h2>What each field adds</h2><table class="stack" data-t="nfdrop"></table></div>
+    <div><h2>When the macro gets it wrong</h2><h3>It sets no planters</h3><p>Old planters are usually still recorded. Stopping it, collecting what's out, clearing the list with F5 and setting max planters to 3 fixes most cases.</p><h3>It plants in the wrong field</h3><p>Unsteady FPS. Bamboo planters end up in Blue Flower, Pineapple ones on Mountain Top, Cactus ones in Strawberry. Closing a laptop lid does it too.</p><h3>Nothing works since an update</h3><p>In July 2026 a Roblox update broke Natro's planters, and the fix was shared in its Discord server.</p><h3>During Honeyday</h3><p>Planters stay on, but nectar sipping is turned off so you never leave the boosted field.</p></div></div></div>
+  <div class="band grass"><h2>Nectar videos</h2><div class="vids" data-vid="nectar"></div><p class="muted">The setups, cycle and material plans come from the Complete Planter and Nectar Guide by KOI and BSGH helpers, July 2026. Growth and field bonuses come from the wiki.</p></div>
+</section>
+
+<section data-view="bosses" hidden>
+  <div class="band red"><h1>Bosses and Stinger runs</h1><p class="lede">Short tactics. Respawn times are without Gifted Vicious Bee, which cuts them by 15%.</p></div>
+  <div class="band"><table class="stack" data-t="boss"></table></div>
+  <div class="band grass"><h2>Hunting Rogue Vicious Bee</h2><div class="two"><div><ul class="plain"><li>Join servers with one or two players. Turn on Shift Lock and angle the camera under the field: you'll see the bee below it.</li><li>Check Mountain Top, Spider, Cactus, Rose, then Pepper. You can't see under Clover, and it pays least.</li><li>When it looks at you, keep moving. When it spins, stand still and step out of circles that land on you.</li><li>Stand on something higher than the spikes, like a cactus, to fight it hands off.</li></ul></div><div><table class="stack" data-t="vic"></table></div></div></div>
+  <div class="band"><div class="cards wide">
+    <article><h3>Coconut Crab</h3><p>Build 10x Precision and Focus in Pepper Patch first, then run in before they expire. Drop coconuts on it, since you usually get them back. Its health resets if you leave.</p></article>
+    <article><h3>Mondo Chick</h3><p>Have Focus and Precision stacked before the hour. Kill it yourself before a boost: Red wants 6x blessing, Blue 7x.</p></article>
+    <article><h3>Commando Chick</h3><p>Stand on the edge of the last stair. It still spawns, your bees can reach it, and you take little damage. The 100th capture gives a Star Treat, which makes it a good alt farm.</p></article>
+    <article><h3>Stump Snail</h3><p>Its health is saved, so chip at it while you do other things. Keep it on respawn if you want the Blue booster to roll Stump.</p></article>
+    <article><h3>Stick Bug Challenge</h3><p>Trigger your Coconut Shield before you start so it's ready later. Clear totems while Stick Bug hides, and send the player with the right colour to each one.</p></article>
+    <article><h3>Ant Challenge</h3><p>Fill the meter with your tool while bees fight, and score as much as you can in the first three minutes. Stop swinging if ants pile up. Save Impale for a crowd.</p></article></div></div>
+  <div class="band grass"><h2>Sprouts, Puffshrooms and leaves</h2><details><summary>Sprout types and drops</summary><table class="stack" id="t-sprout"></table></details><details><summary>Pollen needed to pop a Puffshroom</summary><div class="scroll"><table id="t-puff"></table></div></details><details><summary>What leaves can drop in each field</summary><table class="stack" id="t-leaves"></table></details><p><a href="#monsters">Full monster list</a></p></div>
+  <div class="band grass" data-vt="Bosses"></div>
+</section>
+
+<section data-view="routine" hidden>
+  <div class="band honey"><h1>Daily routine</h1><p class="lede">What to collect, and how often.</p></div>
+  <div class="band"><table class="stack" data-t="cool"></table></div>
+  <div class="band grass"><h2>Memory Match</h2><p>Each badge named gives that machine one more chance.</p><table class="stack" data-t="memory"></table></div>
+  <div class="band"><h2>By hand or by macro</h2><ul class="plain"><li>Coconut Crab and the Ant Challenge go much better by hand. Macros score badly at both.</li><li>Mondo Chick is worth doing yourself before a boost.</li><li>Honey Bee's quests double your convert rate for a while, but they get longer fast. Many players keep them for Honeyday.</li></ul><p>Settings are on the <a href="#macro">Macro page</a>, and shared events are on the <a href="#events">Free loot page</a>.</p></div>
+</section>
+
+<section data-view="guides" hidden>
+  <div class="band honey"><h1>More guides</h1><p class="lede">One topic a page. The bar above switches between them.</p></div>
+  <div class="band"><div class="tiles" id="l-guides2"></div></div>
+</section>
+
+<section data-view="planner" hidden>
+  <div class="band honey"><h1>Hive planner</h1><p class="lede">Fill 50 slots, see which Hive Combos light up, or let the planner fit them for you.</p></div>
+  <div class="band"><div class="plan"><div><div class="hivebox"><div class="cellwrap" id="pn-comb"></div></div><p class="count" id="pn-n" aria-live="polite"></p><table class="stack" id="t-pnlv"></table></div>
+    <div><label for="pn-load"><b>Start from a hive</b></label><select id="pn-load"></select>
+      <h3>Pick a bee, then tap slots</h3><div class="facesel" id="pn-bees"></div>
+      <h3>Bee levels</h3><div class="lvlbox"><div class="lvl"><label for="pn-lvl">Bee level</label><select id="pn-lvl"></select><label class="ck"><input type="checkbox" id="pn-g"> All gifted</label></div></div>
+      <div class="chips" id="pn-mode" role="group" aria-label="What a tap does"><button data-m="bee">Tap places the bee</button><button data-m="level">Tap sets the level</button><button data-m="gift">Tap makes it gifted</button></div><p class="acts"><button class="btn alt" id="pn-lall">Set the whole hive to this level</button></p>
+      <p class="acts"><button class="btn" id="pn-fit">Fit combos for me</button><button class="btn alt" id="pn-clear">Empty the hive</button></p>
+      <p class="note" id="pn-msg" aria-live="polite">Moving bees never changes your counts. The planner puts Diamonds near the hive balloon and Buoyants far from it, as the Blue guides suggest.</p></div></div></div>
+  <div class="band grass"><h2 id="pn-ah"></h2><div class="minis" id="pn-on"></div></div>
+  <div class="band"><h2>Also possible with these bees</h2><p>Your counts are enough for each of these alone. Add one and the planner rearranges the hive around it.</p><div class="minis" id="pn-can"></div><p class="muted">Some combos need gifted bees or a mutation, which the card says. Combos are still in the test realm, so shapes can change.</p></div>
+</section>
+
+<section data-view="videos" hidden>
+  <div class="band honey"><h1>Video library</h1><p class="lede" id="vd-line"></p></div>
+  <div class="band"><div class="tools"><input id="q-videos" type="search" placeholder="Title or channel" aria-label="Filter videos"><div class="chips" id="f-vtopic"></div><div class="chips" id="f-vsort"></div></div><p class="count" id="n-videos" aria-live="polite"></p><div class="vlist" id="l-vlib"></div>
+    <p class="muted">Videos without a length or view count were added later: we checked that they exist, but not how current they are. Dates and view counts are from 24 December 2026. The videos can't be played from this site, so what's here is their title, channel, length and chapter list. Anything older than a year has old prices and hives in it.</p></div>
+</section>
+
+<section data-view="quest-guide" hidden>
+  <div class="band honey"><h1>Quest guide</h1><p class="lede">Which bears matter, what they pay, and where every free egg comes from.</p></div>
+  <div class="band"><h2>Every bear, best first</h2><table class="stack" data-t="qprio"></table><p>Every quest with its requirements and rewards: <a href="#quests">Questlines</a>.</p></div>
+  <div class="band grass"><h2>Free eggs and Star Treats</h2><p>The number is how far into that bear's line it comes.</p><table class="stack" data-t="qeggs"></table><p>Your first five Diamond Eggs belong in the Diamond Mask. Four of them can come from this table.</p></div>
+  <div class="band honey"><h2>Spirit Petals</h2><div class="trail" data-trail="petals"></div><div class="two"><p>The belt is first because Windy Bee depends on favor. About 4 million is normal, or 400 Cloud Vials, and favor builds up before you donate a petal too.</p><p>You also get 3 Star Jelly before quest 20 and 30 more after it. The Petal Belt needs 25, so the rest come from elsewhere. The wand is a small upgrade over the Porcelain Dipper, and most players leave it for last.</p></div></div>
+  <div class="band"><h2>Translators</h2><div class="trail" data-trail="translators"></div><p>Bucko first, for Blue Extract and the Hydroponic Planter. Stick Bug moves up if you have nobody to spawn it for you, because Science Bear's 29th quest needs its totems. Red players start with Riley.</p></div>
+  <div class="band grass"><h2>How much Polar Power</h2><div class="two"><div><table class="stack" data-t="polar"></table></div><ul class="plain"><li>The bonus never caps. Each quest adds 5% bee energy.</li><li>Gifted Vicious Bee makes these quests about 5% faster, because mobs come back sooner.</li><li>They also count toward the Quest badge. At 5,000 quests it gives x2.25 capacity, which is why macros keep Polar Bear on.</li></ul></div></div>
+  <div class="band"><h2>Finishing quests faster</h2><div class="two"><ul class="plain"><li>Two quests that name the same field count at the same time, so one trip can finish both.</li><li>Red and Blue Boost tokens make pollen quests much quicker, even on an Early Blue hive.</li><li>A harvested Pesticide Planter gives the most pollen of the cheap ones, and it counts for quests.</li></ul><ul class="plain"><li>Ant quests and the Ant Amulet come from the same runs.</li><li>Dapper Bear's waiting quests cost nothing to leave open.</li><li>Goo quests are easier after the Glue Dispenser, which gives unlimited gumdrops for a while.</li></ul></div></div>
+  <div class="band grass" data-vt="Quests"></div>
+</section>
+
+<section data-view="gifting" hidden>
+  <div class="band honey"><h1>Tickets and gifting</h1><p class="lede">What to buy with tickets, which bee to gift next, and the real odds.</p></div>
+  <div class="band"><h2>Spending tickets</h2><div class="trail" data-trail="tickets"></div><p>BSGH and the wiki's FAQ both start with Tabby Bee. The Complete Earlygame guide starts with Festive. Vicious and Gummy Bee cost materials, so tickets are better kept away from Stingers and Gumdrops. Red players buy Crimson instead of Cobalt.</p></div>
+  <div class="band grass"><h2>Gifting event bees</h2><div class="trail" data-trail="gift"></div><p>Event bees only turn gifted from a Star Treat or a Gingerbread Bear, so treats go to them before Mythics, which can also use fruit. BSGH gifts Vicious Bee the moment you own it. Bear Bee first if you want honey, Festive Bee first if you want loot.</p></div>
+  <div class="band"><h2>Gifting Mythics on Blue</h2><div class="trail" data-trail="mythic"></div><p>From the Definitive guide, for level 15 to 18. The first Buoyant gives x1.2 capacity, the first Fuzzy x1.1 Bomb Power, and the first Tadpole longer bubbles. Six gifted Tadpoles can replace all your Baby Bees.</p></div>
+  <div class="band honey"><h2>Ways to gift a bee</h2><table class="stack" data-t="gifts"></table></div>
+  <div class="band"><div class="two"><div><h2>Royal Jelly odds</h2><table class="stack" data-t="rj"></table><p>Using it on a better bee doesn't help. A Legendary rerolls at the same odds as a Basic Bee.</p></div><div><h2>How Star Eggs work</h2><p>A Star Egg gives a gifted bee type you don't have in your hive, and never an event bee.</p><p>With every Common, Rare, Epic and Legendary already gifted, only a Mythic is left. Opened any earlier, it usually gives a bee you could have rolled yourself.</p><p>A gifted Mythic you already own should be in the hive first, so the egg can't repeat it.</p></div></div></div>
+  <div class="band grass"><h2>Where tickets come from</h2><div class="two"><div><table class="stack" data-t="tsrc"></table></div><div><h3>Buying them with honey</h3><p>Each ticket costs more than the last, and the price jumps after the 500th.</p><table class="stack" id="t-tprice"></table></div></div></div>
+  <div class="band grass" data-vt="Bees"></div>
+</section>
+
+<section data-view="progress" hidden>
+  <div class="band honey"><h1>Progress: levels and items</h1><p class="lede">Pick your bee count to see what level to be, what to own and what to buy next.</p></div>
+  <div class="band" id="pg-top"><h2>Where are you now?</h2><label for="pg-sel"><b>Your bees</b></label><select id="pg-sel" class="bigsel"></select>
+    <div class="pgx"><div class="bpr" id="pg-lv" aria-live="polite"></div><div class="bpr" id="pg-sl"></div></div>
+    <h3 id="pg-nh"></h3><table class="stack" id="t-pgn"></table><h3 id="pg-skh">Leave these for now</h3><ul class="plain" id="pg-sk"></ul><p id="pg-go"></p></div>
+  <div class="band honey"><h2>Every stage at a glance</h2><table class="stack" id="t-pga"></table></div>
+  <div class="band"><h2>The full item order</h2><p>From your first bag to the last planter. Items at the same bee count can swap places if you already have the materials for one.</p><table class="stack ordt" id="t-pgo"></table>
+    <p><b>When to buy slots:</b> keep buying hive slots until the next one costs more than the next item on this list. Then buy the item.</p></div>
+  <div class="band honey"><h2>Items you can skip</h2><table class="stack" id="t-pgs"></table></div>
+  <div class="band"><h2>Sprinklers</h2><p>Badges unlock them, not bees. The Complete Earlygame guide and BSSMeta both say to buy each one as soon as it unlocks.</p><table class="stack" id="t-pgw"></table></div>
+  <div class="band honey"><h2>Event bees and Spirit Petals</h2><div class="two"><ul class="plain"><li><b>Tickets:</b> Tabby Bee first, then Cobalt, then Festive, then Star Treats. The Complete Earlygame guide starts with Festive instead.</li><li><b>Photon Bee:</b> the wiki's FAQ puts it second. The newer Blue guides leave it out, because it does little for a Blue hive.</li></ul><ul class="plain"><li><b>Bear Bee:</b> trade for it as early as you can. It is worth about 1.5x honey.</li><li><b>Spirit Petals:</b> Petal Belt first, then Windy Bee. The Petal Wand is the one most players skip.</li></ul></div></div>
+  <div class="band"><h2>What each source says about levels</h2><table class="stack" id="t-pgl"></table><p class="muted">The levels on this page cover the range where these agree. Item order: the <a href="https://docs.google.com/document/d/12wvnfNINTc5qElT0T_BcK2i1IWv7_Vv58yTifcFQxc4/mobilebasic">Complete Earlygame guide</a>, the <a href="https://docs.google.com/document/d/1MSUCkabnBP2NJ0VE_Au-wfJoSGeRddEmveW5jW2e7gw/mobilebasic">BSGH Early-game Guide 101</a>, <a href="https://bssmeta.org/guides/progression">BSSMeta</a> and <a href="https://bee-swarm-simulator.fandom.com/wiki/User_blog:NuclearFallenKingisOP/Tips_for_buying_basically_everything">older player guides on the wiki</a>. Stage lists: <a href="https://bee-swarm-simulator.fandom.com/wiki/User_blog:MysteriousHologram/Game_Stages_-_Hologram%27s_Version">one</a> and <a href="https://bee-swarm-simulator.fandom.com/wiki/User_blog:TifikoGaming3248/Game_Stages!">two</a>. The <a href="https://bee-swarm-simulator.fandom.com/f/p/4400000000000682164">progression post</a> is a few years old, and we could only read its search preview. Prices are from the wiki.</p></div>
+</section>
+
+<section data-view="levels" hidden>
+  <div class="band honey"><h1>Bee levels</h1><p class="lede">What level your bees should be at each stage, so you don't level too little or too much.</p></div>
+  <div class="band" id="lc-top"><h2>Is your level right?</h2><p>Pick your bee count, then the level most of your bees are at.</p><div class="bpx"><div><label for="lc-st"><b>Where are you?</b></label><select id="lc-st" class="bigsel"></select><div class="lvlbox"><div class="lvl"><label for="lc-l">Bee level</label><select id="lc-l"></select></div></div></div><div class="bpr" id="lc-out" aria-live="polite"></div></div><h3 id="lc-h"></h3><table class="stack" id="t-hit"></table><p class="muted">Bees always hit a monster of their own level or lower. Each level below it halves the chance.</p></div>
+  <div class="band honey"><h2>Bee level at every stage</h2><table class="stack" id="t-lvst"></table>
+    <div class="two"><ul class="plain"><li><b>Too low</b> means your bees miss bosses, run out of energy sooner, and gather and convert less.</li><li><b>Too high</b> means honey went into Treats that should have bought gear, hive slots or a better amulet.</li></ul><ul class="plain"><li><b>Keep the hive even.</b> Each level costs far more than the one before, so raise your lowest bees first.</li><li><b>Swapping a bee is safe.</b> The new bee keeps the level of its slot.</li></ul></div>
+    <p class="muted">Levels at 25, 35 and 45 bees and before the Star Eggs are the ones shown in the <a href="https://docs.google.com/document/d/12wvnfNINTc5qElT0T_BcK2i1IWv7_Vv58yTifcFQxc4/mobilebasic">Complete Earlygame guide's</a> hive pictures. At 30 and 40 bees they come from two player stage lists. The rest come from the <a href="https://docs.google.com/document/d/1i9rz9mGYeVQQD7j2PaBB5p2gZPp_PX1HP-0GltTlWgA/mobilebasic">Definitive Blue guide</a>, the BSGH guides and two players' <a href="https://bee-swarm-simulator.fandom.com/wiki/User_blog:MysteriousHologram/Game_Stages_-_Hologram%27s_Version">stage lists</a>. They are advice, not rules. Bosses and hit chances are from the wiki.</p></div>
+  <div class="band"><h2>Cost of each level</h2><p>Treats give 10 bond and cost 10,000 honey each. These prices are for the step into that level, not the total.</p><table class="stack" id="t-lvl"></table></div>
+  <div class="band grass"><h2>Whole stretches</h2><p id="lvl-sum"></p><table class="stack" id="t-lvlsum"></table><p>Every level adds 5% gather, 10% convert, 5% energy and 3% speed.</p></div>
+  <div class="band"><h2>What makes it cheaper</h2><div class="two"><ul class="plain"><li><b>Gifted Puppy Bee</b> adds 20% bond from treats. It costs 500 tickets and a Star Treat, and pays for itself long before level 18.</li><li><b>A Moon Amulet</b> with Bond From Treats adds up to 10%.</li><li><b>Reindeer Antlers</b> add up to 3%. Together the cap is 33%.</li></ul><ul class="plain"><li>Gathering in fields a bee likes gives a little bond for free. It only matters at low levels.</li><li>Beesmas Feast feeds the whole hive, and bigger Polar Power means bigger servings.</li><li>A new bee keeps the slot's level, so replacing a bee never wastes the honey you fed it.</li></ul></div></div>
+  <div class="band honey"><h2>Which bees first</h2><div class="two"><ul class="plain"><li><b>Up to level 15:</b> the whole hive evenly. From 15 on, slots beat levels until you have 50.</li><li><b>Level 16 to 18:</b> Tadpoles first on Blue, because they fix your fill.</li></ul><ul class="plain"><li><b>Level 18 to 20:</b> BSSMeta takes Diamonds one level ahead of the hive.</li><li><b>Level 21:</b> Diamonds first, then the rest. One level now costs more than everything before it.</li></ul></div></div>
+</section>
+
+<section data-view="materials" hidden>
+  <div class="band honey"><h1>Materials</h1><p class="lede">How much the gear in each stage really takes, and where it comes from.</p><div class="chips pick" data-pick role="group" aria-label="Your hive colour"></div></div>
+  <div class="band"><h2>How much you need</h2><p id="mt-line"></p><table class="stack" id="t-mats"></table></div>
+  <div class="band grass"><h2>Where each one comes from</h2><table class="stack" data-t="mats"></table></div>
+  <div class="band"><h2>What eats materials early</h2><div class="two"><ul class="plain"><li>Every Extract, Oil and Enzyme takes 50 fruit. Fruit fed to bees early is gear you can't craft later.</li><li>Boosts before the Supreme Star fill your bag in seconds, so the Glitter and Smoothies are mostly lost.</li><li>Wax on early beequips comes straight out of your planters.</li></ul><ul class="plain"><li>Diamond Eggs hatched for a chance at a Mythic delay the Diamond Mask.</li><li>Bitterberries work better on high level bees, so mutations wait until level 18 or so.</li><li>The Blender takes 5 minutes an item and only one recipe at a time. A long queue overnight is normal.</li></ul></div></div>
+  <div class="band grass" data-vt="Materials"></div>
+</section>
+
+<section data-view="macro" hidden>
+  <div class="band honey"><h1>Macro guide</h1><p class="lede">The settings Blue players use, and how to read what your hourly report is telling you.</p></div>
+  <div class="band"><h2>Settings that matter</h2><table class="stack" data-t="macset"></table></div>
+  <div class="band grass"><h2>Reading your hourly report</h2><table class="stack" data-t="report"></table></div>
+  <div class="band"><h2>Revolution or Natro</h2><table class="stack" data-t="macros"></table><p>Both are free. Get them from their own Discord servers or GitHub pages, since copies on other sites can carry malware.</p></div>
+  <div class="band honey"><h2>Finding a good server</h2><div class="two"><ul class="plain"><li>Four to six Blue hives in Pine Tree, about your level or higher.</li><li>Your own region, and a restart every 6 to 24 hours.</li></ul><ul class="plain"><li>Around 8 Fuzzy Bees between everyone, for pollination.</li><li>150 or more pops in a Pop Star means it's working. A Tadpole alt of your own beats any server.</li></ul></div></div>
+  <div class="band"><h2>Materials worth burning</h2><div class="two"><ul class="plain"><li><b>Blue Extract:</b> x1.25 Blue Pollen, every 10 minutes. The exception is when you're close to the Tide Popper or Hydroponic Planter.</li><li><b>Enzymes:</b> x1.25 Convert Rate. Pineapples don't come back in Pine Tree, so they suit Beesmas best.</li></ul><ul class="plain"><li><b>Glitter Extend:</b> stretches the Blue Field Booster for 15 minutes. It takes 4 Glitter every 3 hours, so it's mostly a Beesmas thing.</li><li><b>Sticker Stack:</b> roughly doubles honey with a full stack. See the <a href="#sticker-stack">Sticker Stack page</a>.</li></ul></div></div>
+  <div class="band grass"><h2>What to macro at each stage</h2><div class="three"><div><h3>Before the Supreme Star</h3><p>Nectar, Polar Bear and bug runs, with Pine Tree in between. Stingers from Vicious Bee until both guards and the bee are done.</p></div><div><h3>After it, to level 20</h3><p>Pine Tree almost all day. Planters every 2 hours, extracts on, Polar Bear until 1,500.</p></div><div><h3>Level 20 and up</h3><p>Pine Tree with your own alts synced. Red and White macro for nectar, quests and materials, and make honey by hand.</p></div></div></div>
+</section>
+
+<section data-view="early-red" hidden>
+  <div class="band red"><h1>Early Red</h1><p class="lede">It's slower than Blue for almost everyone. This is how it works if you want it anyway.</p></div>
+  <div class="band"><h2>Who it suits</h2><div class="two"><div><p>The guide's own authors only suggest it if you boost by hand nearly every day, know how, and already have alts. Early White is rarer still, because its gear is out of reach.</p><p>There's one more case: a Blue Guiding alt goes Red, so that it never gathers in the blue fields its Guiding Stars should land in.</p></div><div><p>BSGH is stricter. In its view Red makes nothing useful before a fully gifted level 18 hive with a Dark Scythe and two passives.</p><p>Early Blue needs no boosts and little material, and an ungifted level 15 Blue hive can match a weak Red one.</p></div></div></div>
+  <div class="band grass"><h2>What's different from Early Blue</h2><table class="stack" data-t="earlyred"></table><p>The layouts are on the <a href="#hives" data-build="r25">Hives page</a>, for 25, 35 and 45 bees.</p></div>
+  <div class="band"><h2>Tickets</h2><div class="trail" data-trail="redtickets"></div><p>Puppy and Photon Bee only earn their place gifted, so they wait until you can gift them on the spot.</p></div>
+  <div class="band red"><h2>Stingers</h2><div class="trail" data-trail="redsting"></div><p>950 in all, which is most of the work. Vicious Bee gets a Star Treat as soon as you own it.</p></div>
+  <div class="band"><h2>Star Treats</h2><div class="trail" data-trail="redgift"></div></div>
+  <div class="band grass"><h2>Amulets on Early Red</h2><div class="two"><ul class="plain"><li><b>Ant:</b> Red Pollen, Critical Chance, Critical Power.</li><li><b>King Beetle:</b> high Convert Rate, Bee Attack, and pollen in Mushroom, Clover or Blue Flower for Robo Bear.</li></ul><ul class="plain"><li><b>Stick Bug:</b> Red Pollen and Monster Respawn Time. Red can reach a decent score alone.</li><li><b>Star:</b> no big spending before the Supreme, same as Blue.</li></ul></div></div>
+</section>
+
+<section data-view="events" hidden>
+  <div class="band honey"><h1>Free loot</h1><p class="lede">Machines, server events and sprouts that pay out for turning up.</p></div>
+  <div class="band"><h2>Server events</h2><table class="stack" data-t="world"></table><p>Memory Match prizes are on the <a href="#routine">Routine page</a>, and sprout and Puffshroom tables on the <a href="#bosses">Bosses page</a>.</p></div>
+  <div class="band grass"><h2>Sprouts by field</h2><div class="two"><ul class="plain"><li>Red fields give 4 times the Strawberries and no Blueberries. Strawberry Field doubles that again.</li><li>Blue fields give 6 times the Blueberries and no Strawberries.</li><li>Sunflower Field gives 7 times the Sunflower Seeds, and Pineapple Patch 7 times the Pineapples.</li></ul><ul class="plain"><li>Coconut Field adds Coconuts and Tropical Drinks.</li><li>Sprouts in the 35 bee zone give 20% more, but take far more pollen.</li><li>Moon Sprouts only grow at night.</li></ul></div></div>
+  <div class="band"><h2>Blooms</h2><div class="two"><ul class="plain"><li>Popping a bloom scatters its petals and grows another one level higher.</li><li>Level 1 has 3 petals. From level 20 it's always 11.</li></ul><ul class="plain"><li>Easy fields make long chains: level 20 takes 743,000 pollen in Sunflower, but 31.7 million in Clover.</li><li>Petal Shurikens, from the Petal Belt or Wand, add bonus petals.</li></ul></div></div>
+  <div class="band honey"><h2>Wind Shrine</h2><div class="two"><div><p>One donation an hour. Each gives 5,000 favor plus the value of what you put in, and favor raises your chance at a Windy Bee.</p><p>The egg itself only comes from Cloud Vials, after you've donated a Spirit Petal once. The petal gives 500 Treats, a Star Jelly and five of most materials back.</p><p>Blue players also donate Blue Extract while macroing, for the winds.</p></div><div><table class="stack" data-t="favor"></table></div></div></div>
+  <div class="band grass" data-vt="Challenges"></div>
+</section>
+
+<section data-view="sticker-stack" hidden>
+  <div class="band honey"><h1>Sticker Stack</h1><p class="lede">A permanent boost that grows with every new sticker you stack.</p></div>
+  <div class="band"><h2>How it works</h2><div class="two"><ul class="plain"><li>It costs a sticker you haven't stacked yet, or 25 tickets.</li><li>The boost is every stacked sticker's bonus added together.</li><li>It lasts 15 minutes, plus 10 seconds for each sticker, up to an hour.</li></ul><ul class="plain"><li>Each type counts once, and pays a one-time reward.</li><li>Hive skins, cub skins and redeemed vouchers count too.</li><li>Some quests ask for stickers, so a double of each is handy.</li></ul></div></div>
+  <div class="band grass"><h2>When to run it</h2><table class="stack" data-t="stickp"></table><p>Running it all day costs about 600 tickets, so players pay for it with leaderboard places, Stick Bug and Robo Bear.</p></div>
+  <div class="band"><h2>Getting stickers</h2><table class="stack" data-t="stick"></table></div>
+  <div class="band honey"><h2>What a full stack gives Blue</h2><div class="two"><ul class="plain"><li>+56% Capacity, and 325,000 on top</li><li>+175% Convert Rate, and +30% at the hive</li><li>+12% Honey At Hive, +4.5% Honey Per Pollen</li></ul><ul class="plain"><li>+15% Critical Power</li><li>x3 pollen from Common bees</li><li>+20% Instant Conversion on bee gathering</li></ul></div></div>
+  <div class="band"><h2>Sets and storage</h2><div class="two"><ul class="plain"><li>All 12 Star Signs give the Star Cub.</li><li>All 8 mushrooms give the Prismatic Mushroom sticker.</li></ul><ul class="plain"><li>The book starts with 16 slots and grows by 8. The first upgrade costs 20 tickets and the price tops out at 1,000.</li><li>Extra stickers wait in an inbox for 48 hours, then vanish.</li></ul></div><p>Every sticker and what it gives: <a href="#stickers">Stickers in the Reference section</a>.</p></div>
+</section>
+
+<section data-view="beesmas" hidden>
+  <div class="band red"><h1>Beesmas 2026</h1><p class="lede">Aimed at 25 December. It hadn't started when we checked on the 24th, so this comes from the test realm and past years.</p></div>
+  <div class="band"><h2>What's new this year</h2><table class="stack" data-t="newbee"></table><p>Combos and anomalies are covered in full on the <a href="#combos">Combos page</a>.</p></div>
+  <div class="band grass"><h2>What players have ready</h2>
+    <div class="two"><div><p>These amounts are a sensible stockpile based on past events. The 2026 quest list isn't out.</p>
+      <ul class="plain"><li>Don't rebuild your hive around a combo yet. Onett is still rebalancing them.</li><li>Hold off on ticket Stingers. Brambles should drop them for free.</li><li>Finish old quests, and keep Crab, Tunnel Bear and King Beetle ready to kill.</li><li>Keep Gingerbread Bears. Leftovers turn into Aged ones, with a 1.1% gifted chance.</li><li>Leave a few spare bees and slots loose. Rune shapes change about every two hours.</li></ul></div>
+      <div><table class="stack" data-t="prep"></table></div></div></div>
+  <div class="band honey"><h2>Machines</h2><p>From past events. Each one opens when you finish that character's Beesmas quests, and then pays out until the event ends. The 2026 set isn't confirmed.</p><table class="stack" data-t="mach"></table></div>
+  <div class="band"><h2>Making the most of it</h2><div class="two"><ul class="plain"><li>The machine quests pay back the longest, so most players clear those before anything else.</li><li>Blue hives make far more honey during Beesmas, because Glitter Extend and Enzymes become affordable.</li></ul><ul class="plain"><li>Gift Boxes around the map open as you help more characters. Their spots change every year.</li><li>Gingerbread Bears are worth 1 in 100 to gift any bee, event bees included.</li></ul></div></div>
+</section>
+
+<section data-view="early" hidden>
+  <div class="band honey"><h1>Early game: 0 to 35 bees</h1><p class="lede" id="ln-early"></p></div>
+  <div class="steps-nav" id="sn-early"></div>
+  <p class="legend"><span><i class="hx any"></i>Any order</span><span><i class="hx side"></i>Alongside the rest</span><span><i class="hx skip"></i>Can be skipped</span></p>
+  <div class="zones" id="st-early"></div>
+  <div class="book" data-book="early"></div>
+  <div class="band grass"><h2>Quests worth doing</h2><div class="cards">
+    <article><h3>Black Bear and Panda Bear</h3><p>Four free eggs between them by 25 bees: two Silver and two Gold.</p></article>
+    <article><h3>Polar Bear</h3><p>Every quest adds bee energy. 500 Polar Power is the early mark, 1,500 the later one.</p></article>
+    <article><h3>Dapper Bear</h3><p>Ten quests give a tenth beequip slot and a Diamond Egg. There are 16.</p></article>
+    <article><h3>Science Bear</h3><p>31 Enhancements and three Translators. The usual order for those is Bucko, Riley, then Stick Bug.</p></article></div>
+    <p>Every bear, and where each free egg comes from: <a href="#quest-guide">Quest guide</a>.</p></div>
+  <div class="band red"><h2>Worth saving</h2><p class="lede">Early boosts make little honey, and later gear needs most of this.</p><ul class="keep" id="keep"></ul></div>
+  <div class="band"><h2>Videos for this stage</h2><div class="vids" data-vid="stages"></div></div>
+  <p class="band srcs muted" data-src></p>
+</section>
+
+<section data-view="mid" hidden>
+  <div class="band honey"><h1>Mid game: 35 bees to level 20</h1><p class="lede" id="ln-mid"></p></div>
+  <div class="steps-nav" id="sn-mid"></div>
+  <p class="legend"><span><i class="hx any"></i>Any order</span><span><i class="hx side"></i>Alongside the rest</span></p>
+  <div class="zones" id="st-mid"></div>
+  <div class="book" data-book="mid"></div>
+  <div class="band grass"><h2>Quests that matter now</h2><div class="cards">
+    <article><h3>Spirit Bear</h3><p>Opens at 35 bees. Quests 10, 20 and 30 each give a Spirit Petal. The first goes into the Petal Belt.</p></article>
+    <article><h3>Panda Bear</h3><p>The ant quests. The 5th gives a Diamond Egg, the 10th a Star Egg and the 15th a Star Treat.</p></article>
+    <article><h3>Mother Bear</h3><p>Her 10th quest gives a Star Egg and her 14th a Star Treat. Most of it is bee levels, so it happens on its own.</p></article>
+    <article><h3>Dapper Bear</h3><p>The 10th quest gives a Diamond Egg and your tenth beequip slot. There are 16.</p></article></div>
+    <p>Every bear, and where each free egg comes from: <a href="#quest-guide">Quest guide</a>.</p></div>
+  <div class="band"><h2>Videos for this stage</h2><div class="vids" data-vid="stages"></div></div>
+  <p class="band srcs muted" data-src></p>
+</section>
+
+<section data-view="endgame" hidden>
+  <div class="band honey"><h1>Endgame: level 20 and up</h1><p class="lede" id="ln-endgame"></p></div>
+  <div class="steps-nav" id="sn-endgame"></div>
+  <p class="legend"><span><i class="hx side"></i>Alongside the rest</span></p>
+  <div class="zones" id="st-endgame"></div>
+  <div class="book" data-book="endgame"></div>
+  <div class="band"><h2>Videos for this stage</h2><div class="vids" data-vid="stages"></div></div>
+  <p class="band srcs muted" data-src></p>
+</section>
+
+<section data-view="codes" hidden>
+  <div class="band honey"><h1>Codes</h1><p class="lede">13 the wiki lists as working. The ones with field boosts and Marshmallow Bees are worth holding for a real boost, though codes can expire without warning.</p></div>
+  <div class="band"><div class="codes" id="l-codes"></div>
+    <p><b>Other sites disagree on a few.</b> game.guide reported Summer, Cubly, Buzz, Wink, 1MLikes and Cog as working again on 18 December 2026. The wiki does not list them as valid, so try them, but don't count on them.</p>
+    <p>Codes marked "club" need you to join the free <a href="https://www.roblox.com/communities/3982592">Bee Swarm Simulator Club</a> on Roblox first. Ignore any site that asks for your password or Robux in exchange for a code.</p>
+    <details><summary>Expired codes</summary><table class="stack" id="t-old"></table></details></div>
+</section>
+
+<section data-view="reference" hidden>
+  <div class="band honey"><h1>Reference</h1><p class="lede">Full lists for looking things up. The search box at the top covers all of them.</p></div>
+  <div class="band"><div class="index" id="index"></div></div>
+</section>
+<section data-view="bees" hidden>
+  <div class="band honey"><h1>All 46 bees</h1><p class="lede">Hexagon colour shows rarity. Pick a bee for its stats at any level, its abilities and its favourite fields.</p></div>
+  <div class="band"><div class="tools"><input id="q-bees" type="search" placeholder="Name, ability or treat" aria-label="Filter bees"><div class="chips" id="f-rarity"></div><div class="chips" id="f-color"></div><label class="switch"><input type="checkbox" id="bees-g"> Show them gifted</label></div><p id="n-bees" class="count" aria-live="polite"></p><div class="comb" id="l-bees"></div></div>
+  <div class="band honey"><h2>Every bee by level</h2><p>Each level above 1 adds 5% gather, 10% convert, 5% energy and 3% speed. Attack stays the same, but higher bees miss less. Gifted gives 1.5 times gather, convert and attack.</p><div class="lvlbox" id="bl-bar"></div><p id="bl-cost" aria-live="polite"></p><p class="tight"><b>Sort by</b></p><div class="chips" id="f-lsort" role="group" aria-label="Sort bees by"></div><table class="stack" id="t-beelvl"></table><p class="muted">Worked out from each bee's level 1 stats and the level bonuses in the game's code. Real numbers also depend on the flower, your boosts, mutations and beequips.</p></div>
+  <div class="band grass"><h2>Gifted bees</h2><p class="lede">A gifted bee gathers, converts and attacks 1.5 times better, and gives your whole hive a bonus. Bonuses from two of the same gifted bee do not stack.</p><div class="scroll"><table class="stack" id="t-gifted"></table></div></div>
+  <div class="band grass" data-vt="Bees"></div>
+</section>
+<section data-view="fields" hidden>
+  <div class="band grass"><h1>23 fields, by bees needed</h1><p class="lede">Pick a field for its real flower mix, nectar, monsters and the bees that like it.</p></div>
+  <div class="band"><div class="tools"><div class="chips" id="f-field"></div></div><div class="plots" id="l-fields"></div></div>
+</section>
+<section data-view="gear" hidden>
+  <div class="band honey"><h1>Gear, priciest first</h1><p class="lede">Full material lists are on each item's card.</p></div>
+  <div class="band"><div class="tools"><input id="q-gear" type="search" placeholder="Name, stat, shop or ingredient" aria-label="Filter gear"><div class="chips" id="f-gear"></div><label class="switch"><input type="checkbox" id="early"> Show gear under 10 million honey</label></div><table class="stack" id="t-gear"></table></div>
+  <div class="band"><h2>Sprinklers</h2><p class="lede">Sold in the Badge Bearer's Guild, which opens once you have 15 badges.</p><table class="stack" id="t-spr"></table></div>
+  <div class="band grass"><h2>Shops</h2><div class="cards" id="l-shops"></div></div>
+  <div class="band grass" data-vt="Gear"></div>
+</section>
+<section data-view="monsters" hidden>
+  <div class="band red"><h1>Monsters and bosses</h1><p class="lede">Normal respawn times, before any bonuses.</p><label class="switch"><input type="checkbox" id="vicious"> I have a Gifted Vicious Bee (respawns 15% faster)</label></div>
+  <div class="band"><div class="tools"><input id="q-mobs" type="search" placeholder="Name or place" aria-label="Filter monsters"></div><div id="l-mobs"></div></div>
+  <div class="band grass" data-vt="Bosses"></div>
+</section>
+<section data-view="items" hidden>
+  <div class="band honey"><h1>Items and planters</h1></div>
+  <div class="band"><h2>Treats</h2><p class="lede">Feeding a bee its favourite doubles the bond. A favourite treat also has a tiny chance to make the bee gifted.</p><table class="stack" id="t-treats"></table></div>
+  <div class="band grass"><h2>Planters</h2><p class="lede">Costs, growth and loot. Placement is on the <a href="#planters">Nectar page</a>.</p><div class="cards" id="l-planters"></div></div>
+  <div class="band"><h2>Inventory items</h2><div class="tools"><input id="q-items" type="search" placeholder="Filter items" aria-label="Filter items"></div><div class="cards" id="l-items"></div></div>
+  <div class="band grass" data-vt="Materials"></div>
+</section>
+<section data-view="stickers" hidden>
+  <div class="band honey"><h1>Stickers, skins and vouchers</h1><p class="lede">Decorate your hive, trade them in the Hive Hub (see <a href="#values">trading values</a>), or put them on the Sticker Stack for a boost and an item.</p></div>
+  <div class="band"><div class="tools"><input id="q-stickers" type="search" placeholder="Name, boost or source" aria-label="Filter stickers"><div class="chips" id="f-stickers"></div></div><p id="n-stickers" class="count" aria-live="polite"></p><div class="cards" id="l-stickers"></div></div>
+  <div class="band grass" data-vt="Stickers"></div>
+</section>
+<section data-view="badges" hidden>
+  <div class="band honey"><h1>Badges</h1><p class="lede">Each one pays tickets and a permanent boost. A higher tier replaces the boost from the tier below.</p></div>
+  <div class="band"><div id="l-badges"></div></div>
+  <div class="band grass" data-vt="Badges"></div>
+</section>
+<section data-view="tables" hidden>
+  <div class="band honey"><h1>Abilities and tables</h1></div>
+  <div class="band"><h2>Tables</h2>
+    <details><summary>Buffs and debuffs</summary><table class="stack" id="t-buffs"></table></details>
+    <details><summary>Bond needed for each bee level</summary><div class="scroll"><table id="t-bond"></table></div></details>
+    <details><summary>Price of hive slots 26 to 50</summary><div class="scroll"><table id="t-slots"></table></div></details>
+    <details><summary>Blender recipes</summary><table class="stack" id="t-blend"></table></details>
+    <details><summary>Wind Shrine favor per item</summary><div class="scroll"><table id="t-favor"></table></div></details>
+    <details><summary>Cub Buddy skins</summary><table class="stack" id="t-cub"></table></details></div>
+  <div class="band grass"><h2>Passive abilities</h2><div class="cards" id="l-pass"></div></div>
+  <div class="band"><h2>Ability tokens</h2><div class="cards" id="l-abil"></div></div>
+</section>
+<section data-view="updates" hidden>
+  <div class="band honey"><h1>Update log</h1><p class="lede">Live game only. Test realm changes are on the <a href="#home">What's new</a> page.</p></div>
+  <div class="band"><div id="l-updates"></div><details><summary>Before 2025</summary><div id="l-oldup"></div></details></div>
+</section>
+<section data-view="values" hidden>
+  <div class="band honey"><h1>Trading values</h1><p class="lede">What players pay for every sticker, skin, voucher and service, in Star Signs. One Star Sign sticker is 1.</p></div>
+  <div class="band"><h2>How to read these</h2><div class="two"><ul class="plain"><li><b>These are estimates.</b> They come from <a href="https://bssmvalues.com/values">BSS Values</a>, a player-run list, read on 24 December 2026. The game sets no prices.</li><li><b>Check the date in the last column.</b> A price that last changed in May may no longer hold.</li></ul><ul class="plain"><li><b>Demand runs from 0 to 5.</b> High demand trades quickly. At 0 or 1, expect to wait or accept less.</li><li><b>Before that</b> is the last different price on the list, so you can see which way it is moving.</li></ul></div></div>
+  <div class="band honey"><h2>Stickers, skins, vouchers and services</h2><div class="tools"><input id="q-values" type="search" placeholder="Item name" aria-label="Filter values"><div class="chips" id="f-mk"></div><div class="chips" id="f-msort"></div></div><p class="count" id="n-values" aria-live="polite"></p><table class="stack vals" id="t-values"></table></div>
+  <div class="band"><h2>Beequips</h2><p>Beequip prices depend on the stats, so they have their own page.</p><p><a class="btn" href="#beequip-prices">Check a beequip's price</a></p></div>
+  <div class="band grass"><h2>Before you trade</h2><p>Put everything in one trade window, refuse trust trades and middlemen, and compare both sides here first. The <a href="#beequips">Beequips page</a> has the full safety list.</p><div data-vt="Trading"></div></div>
+</section>
+<section data-view="beequip-prices" hidden>
+  <div class="band honey"><h1>Beequip prices</h1><p class="lede">Pick your beequip, tap the stats yours has, and see what it sells for.</p></div>
+  <div class="band" id="bp-top"><div class="bpx"><div class="bpl"><div class="bph"><span class="slot" id="bp-pic"></span><div><label for="bp-sel"><b>Beequip</b></label><select id="bp-sel"></select></div></div><div class="pk"><b>Is it waxed?</b><div class="chips" id="bp-wax" role="group" aria-label="Is it waxed?"></div></div><div id="bp-stats"></div></div><div class="bpr" id="bp-out" aria-live="polite"></div></div>
+    <p id="bp-note"></p><h3 id="bp-lh"></h3><table class="stack bpt" id="t-bp"></table><p class="muted">There are no prices for a beequip with only some of its waxes used.</p></div>
+  <div class="band honey"><h2>Every beequip at a glance</h2><p>Lowest to highest price in Star Signs. A plus means the best ones sell for more.</p><div class="tools"><input id="q-bpb" type="search" placeholder="Beequip name" aria-label="Filter beequips by name"><div class="chips" id="f-bsort"></div></div><p class="count" id="n-bpb" aria-live="polite"></p><table class="stack bpb" id="t-bpb"></table></div>
+  <div class="band"><h2>What the numbers mean</h2><div class="two"><ul class="plain"><li><b>Star Signs are the money.</b> A price of 5 means five Star Sign stickers, whichever signs they are.</li><li><b>Below 1</b> means you give several beequips for one Star Sign.</li><li><b>Big prices are paid in cub skins.</b> In Star Signs: <span id="bp-cubs"></span></li></ul><ul class="plain"><li><b>Hive bonus</b> means the stat helps your whole hive, not just the bee wearing it.</li><li><b>Demand</b> is how much players want it. At 4 or 5 it sells fast. At 0 or 1, expect to wait or take less.</li><li><b>These are estimates.</b> They come from <a href="https://bssmvalues.com/values/beequips">BSS Values</a>, a player-run list, read on 24 December 2026. They move every week.</li></ul></div><p>Before you trade, read <a href="#beequips">how to trade safely</a>.</p></div>
+</section>
+<section data-view="a-z" hidden>
+  <div class="band honey"><h1>All articles</h1><p class="lede">A full article on every bee, item, field, monster, shop, machine and mechanic: drops, odds, health, prices, tips and trivia.</p></div>
+  <div class="band"><div class="tools"><input id="q-az" type="search" placeholder="Filter articles" aria-label="Filter articles"><div class="chips" id="f-az"></div></div><p id="n-az" class="count" aria-live="polite"></p><div class="az" id="l-az"></div></div>
+  <div class="band honey"><h2>Leaderboards</h2><p>The scores on the game's boards when a wiki editor last wrote them down. Player names are left out. Daily boards reset every day, so only their prizes are listed, in their own articles.</p><table class="stack" id="t-lb"></table></div>
+</section>
+<section data-view="article" hidden>
+  <div class="band honey arh"><span class="slot" id="ar-pic"></span><div><h1 id="ar-h"></h1><p class="lede" id="ar-p"></p></div></div>
+  <div id="ar-b"></div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="two"><div><h2>Where this comes from</h2><p>Strategy is summarised in our own words from the community guides linked on the <a href="#home">home page</a>, mainly BSSMeta, the BSGH and Definitive guides and Meta Bee. The Hive Combo list was compiled by mixante and published by BSSMeta. We haven't tested it in game, and where guides disagree the page says so.</p><p>Game data and many descriptions are adapted from the <a href="https://bee-swarm-simulator.fandom.com/">Bee Swarm Simulator Wiki</a> under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA</a>, shortened and reformatted; that text stays under the same licence. All of it was collected on 24 December 2026, and the game may have changed since.</p></div>
+  <div><p>This is an unofficial fan site. It is not made or endorsed by Onett or Roblox. Game artwork, icons and characters belong to Onett and Bee Swarm Simulator. Most images were gathered by contributors to the Bee Swarm Simulator Wiki.</p><p><a href="https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator">Play on Roblox</a> &nbsp; <a href="https://discord.gg/bee">Official Discord</a> &nbsp; <a href="#home">Home page</a></p></div></div>
+</footer>
+<dialog id="card" aria-labelledby="cardname"><button id="shut" aria-label="Close">Close</button><div id="cardbody"></div></dialog>
+<script src="data/core.js"></script>
+<script src="data/questlines.js"></script>
+<script src="data/stickers.js"></script>
+<script src="data/wiki.js"></script>
+<script src="data/art.js"></script>
+<script src="data/stages.js"></script>
+<script src="data/progress.js"></script>
+<script src="data/meta.js"></script>
+<script src="data/guide.js"></script>
+<script src="data/hives.js"></script>
+<script src="data/more.js"></script>
+<script src="data/wax.js"></script>
+<script src="data/market.js"></script>
+<script src="data/aidx.js"></script>
+<script src="data/book-blue.js"></script>
+<script src="data/book-red-white.js"></script>
+<script src="data/book-combos.js"></script>
+<script src="data/book-stages.js"></script>
+<script src="data/videos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
