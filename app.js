@@ -184,7 +184,7 @@ function stagePage(k){
     <div class="trail"></div>
     <details class="more"${S.full?' open':''}><summary>More about this step</summary>${bill(R[i])}${lvBox(x.id)}<div class="post zb"><div class="zc${x.hive||x.plant?'':' one'}"><div><h3>What to know</h3><dl class="facts">${x.info.map(([h,t])=>`<div><dt>${esc(h)}</dt><dd>${esc(t)}</dd></div>`).join('')}</dl>${defs(x.set)}<p class="tip">${esc(x.tip)}</p>${x.split?`<h3 class="sp">Guides disagree here</h3>${ul(x.split)}`:''}</div>
       <div>${x.hive?[].concat(x.hive).map((k,j)=>j?`<details class="alt2"><summary>Or: ${esc(HN[k]||hiveRow(k)[1])}</summary>${hiveMini(k,1)}</details>`:hiveMini(k)).join(''):''}${x.plant?`<h3>Planters, in this order</h3>${shelf(x.plant)}`:''}</div></div></div></details></section>`).join('');
-  $('fl-'+k).innerHTML=`<button class="btn" data-full aria-pressed="${S.full}">${S.full?'Hide the details':'Open all the details'}</button>`;
+  $('fl-'+k).innerHTML=`<button class="btn" data-full aria-pressed="${S.full}">${S.full?'Hide the details':'Open all the details'}</button> <span class="wdh">Tap a <b>bold</b> word to see what it means.</span>`;
   $('st-'+k).querySelectorAll('.zone').forEach(z=>{wordify(z.querySelector('.why'));wordify(z.querySelector('.sh'));wordify(z.querySelector('.more'))});wordify($('ln-'+k));
   const E=[...$('st-'+k).querySelectorAll('.trail')];
   R.forEach((o,i)=>trail(E[i],o.s,{max:o.split?3:8,split:o.split,npc:o.npc,num:!o.split}));
