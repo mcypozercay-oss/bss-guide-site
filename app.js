@@ -167,10 +167,15 @@ const PK={e0:'10',e1:'20',m1:'30',m2:'40',m3:'45',m4:'roll',n1:'n1',n2:'n2',n3:'
 const lvBox=id=>{const v=B.lv[id];return`<div class="lvb"><p class="lvn"><small>Bee level</small><b>${lvR(v)}</b></p><div><p><b>Aim for:</b> ${esc(v[3])}</p><p><b class="dn1">Too low?</b> ${esc(v[4])}</p><p><b class="dn1">Too high?</b> ${esc(v[5])}</p>${v[6]?`<p>${esc(v[6])}</p>`:''}</div></div>`};
 /* game words: the first time one shows up it can be tapped for its meaning */
 const WD={};B.words.forEach((w,i)=>w[1].forEach(a=>WD[a]=i));
+/* names of bees, gear, items, bosses and fields open their own card. Names that are also normal words are left out */
+{const no=new Set(['Present','Treat','Brick','Coconut','Strawberry','Pineapple','Ticket','Cog','Spider','Frog','Slime','Bloom','Brick Bloom','Mantis','Scorpion','Sprinklers','Oil','Pouch','Jar','Helmet']),add=(a,n)=>{if(!(a in WD)&&!no.has(a))WD[a]=n};
+for(const k of['bees','gear','planters','items','mobs','fields','beequips'])for(const x of B[k])add(x.n,x.n);
+for(const b of B.bees)add(b.n+'s',b.n);for(const n of['Tadpole','Buoyant','Diamond','Vector'])add(n+'s',n+' Bee');add('Fuzzies','Fuzzy Bee');
+for(const[a,n]of[['Micro-Converters','Micro-Converter'],['Bitterberries','Bitterberry'],['Blueberries','Blueberry'],['Moon Charms','Moon Charm'],['Super Smoothies','Super Smoothie'],['Purple Potions','Purple Potion'],['Vicious Bees','Vicious Bee']])add(a,n)}
 const WX=new RegExp('(?<![\\w/#-])('+Object.keys(WD).sort((a,b)=>b.length-a.length).map(a=>a.replace(/[/]/g,'\\/')).join('|')+')(?![\\w/-])','g'),NOW='a,button,summary,h1,h2,h3,h4,th,dt,.trail,.tkey,.hivebox,.counts,.muted,.chhead,.wd,select,label';
 function wordify(e){
   const seen=new Set,w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT),L=[];while(w.nextNode())L.push(w.currentNode);
-  for(const n of L){if(!n.data.trim()||n.parentElement.closest(NOW))continue;let h='',p=0;for(const m of n.data.matchAll(WX)){const i=WD[m[0]];if(seen.has(i))continue;seen.add(i);h+=esc(n.data.slice(p,m.index))+`<button class="wd" data-wd="${i}">${esc(m[0])}</button>`;p=m.index+m[0].length}
+  for(const n of L){if(!n.data.trim()||n.parentElement.closest(NOW))continue;let h='',p=0;for(const m of n.data.matchAll(WX)){const i=WD[m[0]];if(seen.has(i))continue;seen.add(i);h+=esc(n.data.slice(p,m.index))+`<button class="wd" ${typeof i==='number'?`data-wd="${i}"`:`data-card="${esc(i)}"`}>${esc(m[0])}</button>`;p=m.index+m[0].length}
     if(p){const s=document.createElement('span');s.innerHTML=h+esc(n.data.slice(p));n.replaceWith(...s.childNodes)}}}
 const wdPop=i=>{const w=B.words[i];pop(`<h2 id="cardname">${esc(w[0])}</h2><p class="wdt">${esc(w[2])}</p>${w[3]?`<p><a class="btn" href="#${w[3]}">Read more</a></p>`:''}<p class="muted"><a href="#new">All game words</a></p>`)};
 /* long details fold away. The choice is remembered */
@@ -184,7 +189,7 @@ function stagePage(k){
     <div class="trail"></div>
     <details class="more"${S.full?' open':''}><summary>More about this step</summary>${bill(R[i])}${lvBox(x.id)}<div class="post zb"><div class="zc${x.hive||x.plant?'':' one'}"><div><h3>What to know</h3><dl class="facts">${x.info.map(([h,t])=>`<div><dt>${esc(h)}</dt><dd>${esc(t)}</dd></div>`).join('')}</dl>${defs(x.set)}<p class="tip">${esc(x.tip)}</p>${x.split?`<h3 class="sp">Guides disagree here</h3>${ul(x.split)}`:''}</div>
       <div>${x.hive?[].concat(x.hive).map((k,j)=>j?`<details class="alt2"><summary>Or: ${esc(HN[k]||hiveRow(k)[1])}</summary>${hiveMini(k,1)}</details>`:hiveMini(k)).join(''):''}${x.plant?`<h3>Planters, in this order</h3>${shelf(x.plant)}`:''}</div></div></div></details></section>`).join('');
-  $('fl-'+k).innerHTML=`<button class="btn" data-full aria-pressed="${S.full}">${S.full?'Hide the details':'Open all the details'}</button> <span class="wdh">Tap a <b>bold</b> word to see what it means.</span>`;
+  $('fl-'+k).innerHTML=`<button class="btn" data-full aria-pressed="${S.full}">${S.full?'Hide the details':'Open all the details'}</button> <span class="wdh">Tap a <b>bold</b> word to see what it is.</span>`;
   $('st-'+k).querySelectorAll('.zone').forEach(z=>{wordify(z.querySelector('.why'));wordify(z.querySelector('.sh'));wordify(z.querySelector('.more'))});wordify($('ln-'+k));
   const E=[...$('st-'+k).querySelectorAll('.trail')];
   R.forEach((o,i)=>trail(E[i],o.s,{max:o.split?3:8,split:o.split,npc:o.npc,num:!o.split}));
