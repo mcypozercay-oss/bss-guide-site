@@ -91,9 +91,9 @@ nfast:[['Example','Nectar growth','A 2 hour planter gives'],[['Hydroponic in Pin
 nmat:[['Planter','Go back and forth between','What you\'re after'],[['Pesticide','Spider and Pepper','Bitterberries, and Motivating to condense'],['Tacky','Dandelion and Sunflower','Field Dice, and Glitter for the Petal Planter'],['Blue Clay','Bamboo and Pine Tree','Blue Extract for the Hydroponic Planter'],['Red Clay','Mushroom and Rose','Used between Stinger chains'],['Hydroponic','Blue Flower and Bamboo','Loaded Dice, and two nectars to condense'],['Heat-Treated','Mushroom and Pepper','Loaded Dice, and two nectars to condense'],['Petal','Dandelion and Sunflower','Field Dice, Glitter and two nectars'],['The Planter Of Plenty','Mountain Top and any other field','A chance at Turpentine']]],
 nfdrop:[['Field','Extra things its planters drop'],[['Sunflower','Sunflower Seeds, Oil'],['Pineapple','Pineapples, Moon Charms'],['Red fields','Strawberries'],['Blue fields','Blueberries'],['Pepper and Spider','Bitterberries'],['Stump','Gumdrops'],['Pine Tree','Whirligigs'],['Cactus and Rose','Stingers'],['Mushroom','Soft Wax'],['Coconut','Tropical Drinks'],['35 Bee Zone','Coconuts']]]
 });
-/* stages follow bee count: the Supreme Star starts mid game, level 20 fully gifted is endgame */
+/* stages follow bee count: the Supreme Star starts mid game, level 18 fully gifted late game, level 20 endgame */
 for(const k of['b35','b45','blue-bsgh-45','bpre'])move('Blue',k,'Early game');for(const k of['r35','r45'])move('Red',k,'Early game');
-for(const h of['b47','b15','b16','b17','bsemi','bfull','blue-bsgh-prerbc','blue-bsgh-semi'])if(G.Blue.hives.some(x=>x[0]===h))move('Blue',h,'Mid game');
+for(const[g,a]of[['Mid game',['b47','b15','b16','b17','blue-bsgh-prerbc']],['Late game',['bsemi','bfull','blue-bsgh-semi']]])for(const h of a)if(G.Blue.hives.some(x=>x[0]===h))move('Blue',h,g);
 for(const[h,n]of[['b25','Blue, 25 bees'],['b35','Blue, 35 bees'],['b45','Blue, 45 bees'],['blue-bsgh-45','Blue, 45 bees, BSGH']])G.Blue.hives.find(x=>x[0]===h)[1]=n;
 /* the level printed on the bees in each guide picture */
 for(const[h,l]of[['mix25',5],['b25',5],['mix35',7],['b35',7],['mix45',10],['b45',10],['bpre',12]])G.Blue.hives.find(x=>x[0]===h)[4].unshift('The guide shows these bees at level '+l+'.');
